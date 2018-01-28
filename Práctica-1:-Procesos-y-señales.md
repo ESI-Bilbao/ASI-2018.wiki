@@ -1,4 +1,3 @@
-Práctica 1: Procesos y señales
 
 1. [[Motivación]]
 1. [[Competencias a desarrollar]]

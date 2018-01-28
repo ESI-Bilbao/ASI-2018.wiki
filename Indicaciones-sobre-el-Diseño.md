@@ -22,7 +22,7 @@ dentro de la jerarquía.
 
 
 
-![](https://github.com/ESI-Bilbao/ASI-2018/blob/images/croquis-p1-c1.png)
+![](https://github.com/ESI-Bilbao/ASI-2018/blob/images/croquis-p1-c1.png=100)
 
 
 

@@ -1,3 +1,3 @@
 Welcome to the ASI-2018 wiki!
 
-[[Motivación|Mot]]
+[[Motivación|Motivación]]

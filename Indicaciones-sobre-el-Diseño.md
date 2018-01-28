@@ -13,12 +13,17 @@ el mecanismo de recogida de parámetros de la línea de comandos desde la funci�
 main(). Al menos el manejo de los parámetros argc y argv de esa función main es 
 importante. Para alumnos más avanzados se propone que aprendan a manejar el
 estándar de tratamiento de parámetros de UNIX consultando el manual de getopt().
-3. Aunque en el enunciado de la práctica adicional se pro
+3. Aunque en el enunciado de la práctica adicional se propone una jerarquía clara de
 procesos, reflexionar sobre qué procesos se van a ejecutar y qué función va a realizar
 cada proceso en la aplicación. Hacer un programa sencillo que despliegue los procesos
-y, posteriormente, monitorizarlos desde el sistema con
+y, posteriormente, monitorizarlos desde el sistema con ps, top, etc. Pensar bien en qué 
 información maneja cada proceso para decidir quién debe realizar qué funciones
 dentro de la jerarquía.
+
+
+
+
+
 
 
 

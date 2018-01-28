@@ -1,5 +1,3 @@
-# Motivación
-
 UNIX es un sistema operativo multiplataforma, multiproceso y multiusuario. Multiplataforma
 quiere decir que se puede encontrar este sistema operativo en muchas arquitecturas
 diferentes de computación, desde arquitecturas multiprocesador, a ordenadores personales o

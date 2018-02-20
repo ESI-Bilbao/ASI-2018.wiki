@@ -13,8 +13,7 @@ entre procesos.
 En un caso se propone utilizar named-pipes como recurso de comunicaciones.
 En otro caso se propone utilizar las colas de mensajes del sistema como recurso de
 comunicaciones.
-### Una vez implementados los diferentes mecanismos conviene observar las siguientes
-cuestiones:
+### Una vez implementados los diferentes mecanismos conviene observar las siguientes cuestiones:
 * ¿Qué ventajas tiene un mecanismo sobre otro (pipes vs named-pipes vs mensajes)?
 * ¿Cómo se han creado los named-pipes?
 * ¿Qué cosas hay que tener en cuenta al utilizar los named-pipes en cuanto a la forma de abrirlos?

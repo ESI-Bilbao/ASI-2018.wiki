@@ -12,7 +12,7 @@ decir en vez de leer los mensajes desde el teclado, permitir que algunos proceso
 número determinado de mensajes de una lista proporcionada, guardando una temporización
 definida a gusto del usuario entre mensajes. Se debe de conservar también el procedimiento
 original por si se quisiera realizar pruebas manuales.
-###A la hora de pensar en el diseño de la aplicación conviene analizar algunos aspectos como:
+### A la hora de pensar en el diseño de la aplicación conviene analizar algunos aspectos como:
 * ¿Cómo se distinguen los mensajes de cada proceso cliente en la cola?
 * ¿Cómo conoce el proceso servidor donde mandar los mensajes a los procesos cliente?
 * ¿Cómo se gestiona la entrega de mensajes de respuesta hacia los procesos cliente?

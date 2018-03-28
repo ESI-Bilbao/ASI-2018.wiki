@@ -1,4 +1,4 @@
-## Descripción de la prueba practica
+## Descripción de la prueba práctica
 La práctica consistirá en un trabajo incremental, en el cual el monitor va a comunicarse
 y sincronizarse con una jerarquía de procesos “client” a través de diversos mecanismos
 de comunicación y sincronización.

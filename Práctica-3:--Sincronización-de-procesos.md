@@ -2,5 +2,5 @@
 1. [[Competencias a desarrollar en la práctica 3]]
 1. [[Práctica de Diseño: Añadir estadísticas a servidor]]
 1. [[Práctica de Diseño: Cuestiones a considerar]]
-1. [[Indicaciones sobre el Diseño de la práctica 2]]
+1. [[Indicaciones sobre el Diseño de la práctica 3]]
 1. [[Enunciado de la práctica 3 de Evaluación]]
